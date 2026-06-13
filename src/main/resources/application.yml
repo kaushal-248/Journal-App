@@ -1,0 +1,18 @@
+﻿spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/journaldb
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: chaudharykaushal912@gmail.com
+    password: YOUR_16_CHAR_APP_PASSWORD_HERE
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8080

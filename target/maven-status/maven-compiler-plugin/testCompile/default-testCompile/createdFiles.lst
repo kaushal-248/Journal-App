@@ -1,0 +1,7 @@
+net\engineeringdigest\journalApp\repository\UserRepositoryImplTests.class
+net\engineeringdigest\journalApp\service\UserServiceTest.class
+net\engineeringdigest\journalApp\service\UserArgumentsProvider.class
+net\engineeringdigest\journalApp\service\UserDetailsServiceImplTest.class
+net\engineeringdigest\journalApp\JournalAppApplicationTests.class
+net\engineeringdigest\journalApp\repository\UserSchedulersTest.class
+net\engineeringdigest\journalApp\service\EmailServiceTest.class
